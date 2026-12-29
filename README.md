@@ -4,7 +4,7 @@
 
 | 分类 | 笔记 | 内容 |
 |---|---|---|
-| 运行机制 | [从内存泄漏到硬中断为什么不能睡眠](interrupt-and-sleep.md) | malloc 与 calloc、内核分配标志、执行上下文、PCB、current 和摄像头取帧 |
+| 运行机制 | [从内存泄漏到硬中断为什么不能睡眠](docs/runtime/interrupt-and-sleep.md) | malloc 与 calloc、内核分配标志、执行上下文、PCB、current 和摄像头取帧 |
 | 运行机制 | [多客户端视频发送](docs/runtime/multi-client-streaming.md) | 主线程、发送线程、队列分发与退出流程 |
 | 场景问题排查 | [场景问题排查](docs/troubleshooting/scene-troubleshooting.md) | 黑屏、绿屏、双客户端发送阻塞和网络吞吐量实测 |
 | 运行机制 | [从设备发现到视频画框](docs/runtime/client-and-ai.md) | Windows 客户端、TCP 收帧与区域入侵方案 |
